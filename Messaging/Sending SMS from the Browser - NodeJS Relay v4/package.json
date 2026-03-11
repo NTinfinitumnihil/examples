@@ -10,9 +10,9 @@
   },
   "dependencies": {
     "@signalwire/realtime-api": "^4.0.0",
-    "body-parser": "^1.20.0",
+    "body-parser": "^1.20.4",
     "dotenv": "^16.0.0",
-    "express": "^4.17.3",
+    "express": "^4.22.1",
     "is-e164-phone-number": "^1.0.0"
   }
 }
